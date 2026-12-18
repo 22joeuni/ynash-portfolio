@@ -233,6 +233,7 @@ section{scroll-margin-top:24px}
   .steps li{padding-inline-start:46px}
   .head{padding-top:28px}
   .more summary{display:none}
+  .shot{position:sticky;top:24px}
 }
 
 /* index of the five sites, desktop hero only */
