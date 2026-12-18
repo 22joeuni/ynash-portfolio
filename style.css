@@ -12,7 +12,7 @@
 }
 
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
 body{
   margin:0;
   background:var(--bg);
@@ -50,6 +50,7 @@ p{margin:0}
   max-width:1080px;margin:0 auto;
   padding:clamp(34px,7vw,74px) var(--pad) clamp(44px,8vw,88px);
 }
+.hero-text{min-width:0}
 .eyebrow{
   font-size:.82rem;letter-spacing:.02em;color:var(--muted);
   margin-bottom:18px;
@@ -117,12 +118,12 @@ section{scroll-margin-top:24px}
 .kind{color:var(--accent);font-size:.9rem;margin-top:2px}
 .desc{margin-top:14px;color:#302c24;max-width:44ch}
 .facts{
-  list-style:none;margin:16px 0 0;padding:0;
-  display:flex;flex-wrap:wrap;gap:6px 18px;
-  font-size:.84rem;color:var(--muted);
+  list-style:none;margin:18px 0 0;padding:0;
+  display:grid;gap:4px;
+  font-size:.86rem;
 }
-.facts li{display:flex;gap:7px}
-.facts b{font-weight:600;color:#4a4437}
+.facts li{display:flex;gap:10px;align-items:baseline}
+.facts b{font-weight:500;color:var(--muted);min-width:4.8em;font-size:.78rem;letter-spacing:.02em}
 .go{
   display:inline-flex;align-items:center;gap:8px;
   margin-top:20px;
@@ -208,6 +209,29 @@ section{scroll-margin-top:24px}
   .head{padding-top:28px}
 }
 
+/* index of the five sites, desktop hero only */
+.index{display:none}
+@media (min-width:900px){
+  .hero{
+    display:grid;
+    grid-template-columns:minmax(0,1.55fr) minmax(0,.72fr);
+    gap:clamp(40px,6vw,80px);
+    align-items:start;
+  }
+  .index{display:block;padding-top:6px}
+  .index .eyebrow{margin-bottom:8px}
+  .index ol{list-style:none;margin:0;padding:0}
+  .index li+li{border-top:1px solid var(--line)}
+  .index a{
+    display:flex;align-items:baseline;gap:10px;
+    padding:10px 0;text-decoration:none;font-size:.93rem;
+    transition:color .2s;
+  }
+  .index a:hover{color:var(--accent)}
+  .index .n{font-size:.7rem;letter-spacing:.14em;color:var(--muted)}
+  .index i{font-style:normal;font-size:.76rem;color:var(--muted);margin-inline-start:auto}
+}
+
 @media (min-width:1040px){
   .project{padding-top:56px;padding-bottom:56px}
 }
@@ -226,6 +250,7 @@ section{scroll-margin-top:24px}
 }
 
 @media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
   *{transition:none!important}
   .shot:hover img{transform:none}
 }
