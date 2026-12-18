@@ -1,5 +1,9 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl"
+  data-en-title="YNash · complete sites and online stores"
+  data-en-desc="Youssef Elnashar (YNash). I build complete stores and booking sites: the front end, the orders, and a dashboard for the owner. Five of them are live now."
+  data-en-ogtitle="YNash · complete sites and online stores"
+  data-en-ogdesc="Complete stores and booking sites, handed over working, with a dashboard. Five sites live.">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -13,64 +17,68 @@
 <meta property="og:image" content="https://22joeuni.github.io/ynash-portfolio/img/balakona-desk.webp">
 <link rel="preload" href="fonts/amiri-700-arabic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/ibm-plex-sans-arabic-400-arabic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="fonts.css?v=3">
-<link rel="stylesheet" href="style.css?v=3">
+<script>try{if(localStorage.getItem('ynash-lang')==='en'){document.documentElement.lang='en';document.documentElement.dir='ltr';document.documentElement.className='lang-en';}}catch(e){}</script>
+<link rel="stylesheet" href="fonts.css?v=4">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 
 <header class="head">
   <a class="brand" href="#top" aria-label="YNash">YNash</a>
-  <nav class="nav">
-    <a href="#work">الأعمال</a>
-    <a href="#how" class="nav-hide">طريقة العمل</a>
-    <a href="#contact">تواصل</a>
-  </nav>
+  <div class="head-end">
+    <nav class="nav">
+      <a href="#work" data-en="Work">الأعمال</a>
+      <a href="#how" class="nav-hide" data-en="How I work">طريقة العمل</a>
+      <a href="#contact" data-en="Contact">تواصل</a>
+    </nav>
+    <button class="lang" id="lang" type="button" aria-label="Switch to English" lang="en">EN</button>
+  </div>
 </header>
 
 <main id="top">
 
   <section class="hero">
     <div class="hero-text">
-    <p class="eyebrow">يوسف النشار · طالب هندسة اتصالات، القاهرة</p>
-    <h1>مواقع كاملة،<br>بتتسلّم شغالة.</h1>
-    <p class="lede">ببني متاجر ومواقع حجز من الأول للآخر: الواجهة، والطلبات، ولوحة تحكم صاحب المكان يعدّل بيها من غير كود. الخمس مواقع اللي تحت كلها على النت دلوقتي، افتح أي واحد منهم.</p>
-    <p class="meta"><span class="live"></span> خمسة مواقع شغالة</p>
+    <p class="eyebrow" data-en="Youssef Elnashar · Communications engineering student, Cairo">يوسف النشار · طالب هندسة اتصالات، القاهرة</p>
+    <h1 data-en="Complete sites,<br>handed over working.">مواقع كاملة،<br>بتتسلّم شغالة.</h1>
+    <p class="lede" data-en="I build stores and booking sites from start to finish: the front end, the orders, and a dashboard the owner can use to change things without code. All five sites below are live right now, so open any of them.">ببني متاجر ومواقع حجز من الأول للآخر: الواجهة، والطلبات، ولوحة تحكم صاحب المكان يعدّل بيها من غير كود. الخمس مواقع اللي تحت كلها على النت دلوقتي، افتح أي واحد منهم.</p>
+    <p class="meta"><span class="live"></span> <span data-en="Five sites live">خمسة مواقع شغالة</span></p>
     </div>
-    <nav class="index" aria-label="المواقع">
-      <p class="eyebrow">المواقع الخمسة</p>
+    <nav class="index" aria-label="المواقع" data-en-aria="The five sites">
+      <p class="eyebrow" data-en="The five sites">المواقع الخمسة</p>
       <ol>
-        <li><a href="#p-balakona"><span class="n">01</span> بلكونة <i>كافيه ومطعم</i></a></li>
-        <li><a href="#p-darqamar"><span class="n">02</span> دار قمر <i>بوتيك</i></a></li>
-        <li><a href="#p-smilecare"><span class="n">03</span> سمايل كير <i>عيادة أسنان</i></a></li>
-        <li><a href="#p-midad"><span class="n">04</span> مِداد <i>منصة كورسات</i></a></li>
-        <li><a href="#p-nova"><span class="n">05</span> NØVA <i>متجر ملابس</i></a></li>
+        <li><a href="#p-balakona"><span class="n">01</span> <span class="name" data-en="Balakona">بلكونة</span> <i data-en="café and restaurant">كافيه ومطعم</i></a></li>
+        <li><a href="#p-darqamar"><span class="n">02</span> <span class="name" data-en="Dar Qamar">دار قمر</span> <i data-en="boutique">بوتيك</i></a></li>
+        <li><a href="#p-smilecare"><span class="n">03</span> <span class="name" data-en="Smile Care">سمايل كير</span> <i data-en="dental clinic">عيادة أسنان</i></a></li>
+        <li><a href="#p-midad"><span class="n">04</span> <span class="name" data-en="Midad">مِداد</span> <i data-en="course platform">منصة كورسات</i></a></li>
+        <li><a href="#p-nova"><span class="n">05</span> <span class="name" data-en="NØVA">NØVA</span> <i data-en="clothing store">متجر ملابس</i></a></li>
       </ol>
     </nav>
   </section>
 
   <section id="work" class="work">
     <div class="sec-head">
-      <p class="eyebrow">الأعمال</p>
-      <h2>خمسة مواقع، كلها على النت</h2>
+      <p class="eyebrow" data-en="Work">الأعمال</p>
+      <h2 data-en="Five sites, all live">خمسة مواقع، كلها على النت</h2>
     </div>
 
     <article class="project" id="p-balakona">
       <a class="shot" href="https://22joeuni.github.io/balakona-cafe-demo/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
         <picture>
           <source media="(max-width: 720px)" srcset="img/balakona-phone.webp" type="image/webp">
-          <img src="img/balakona-desk.webp" alt="الصفحة الرئيسية لموقع بلكونة" width="1200" height="745" fetchpriority="high">
+          <img src="img/balakona-desk.webp" alt="الصفحة الرئيسية لموقع بلكونة" data-en-alt="Home page of the Balakona site" width="1200" height="745" fetchpriority="high">
         </picture>
       </a>
       <div class="body">
         <p class="num">01</p>
-        <h3>بلكونة</h3>
-        <p class="kind">كافيه ومطعم مصري</p>
-        <p class="desc">منيو كامل بالسلة، ومناطق توصيل، والطلب بيتبعت على واتساب برسالة جاهزة. ولوحة للمطعم فيها الطلبات والحجوزات وحالة كل واحدة.</p>
+        <h3 data-en="Balakona">بلكونة</h3>
+        <p class="kind" data-en="Egyptian café and restaurant">كافيه ومطعم مصري</p>
+        <p class="desc" data-en="A full menu with a cart, delivery areas, and orders that arrive on WhatsApp as a ready written message. The restaurant's dashboard holds the orders, the reservations, and where each one stands.">منيو كامل بالسلة، ومناطق توصيل، والطلب بيتبعت على واتساب برسالة جاهزة. ولوحة للمطعم فيها الطلبات والحجوزات وحالة كل واحدة.</p>
         <ul class="facts">
-          <li><b>النشر</b> GitHub Pages</li>
-          <li><b>البيانات</b> Supabase</li>
+          <li><b data-en="Hosting">النشر</b> GitHub Pages</li>
+          <li><b data-en="Data">البيانات</b> Supabase</li>
         </ul>
-        <a class="go" href="https://22joeuni.github.io/balakona-cafe-demo/" target="_blank" rel="noopener">افتح الموقع<span aria-hidden="true">↗</span></a>
+        <a class="go" href="https://22joeuni.github.io/balakona-cafe-demo/" target="_blank" rel="noopener"><span class="go-t" data-en="Open the site">افتح الموقع</span><span aria-hidden="true">↗</span></a>
       </div>
     </article>
 
@@ -78,19 +86,19 @@
       <a class="shot" href="https://22joeuni.github.io/dar-qamar-boutique/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
         <picture>
           <source media="(max-width: 720px)" srcset="img/darqamar-phone.webp" type="image/webp">
-          <img src="img/darqamar-desk.webp" alt="الصفحة الرئيسية لبوتيك دار قمر" width="1200" height="745" loading="lazy">
+          <img src="img/darqamar-desk.webp" alt="الصفحة الرئيسية لبوتيك دار قمر" data-en-alt="Home page of the Dar Qamar boutique" width="1200" height="745" loading="lazy">
         </picture>
       </a>
       <div class="body">
         <p class="num">02</p>
-        <h3>دار قمر</h3>
-        <p class="kind">بوتيك</p>
-        <p class="desc">كتالوج بالأسعار والمقاسات والألوان، سلة، وطلب على واتساب. ولوحة تزوّد بيها المنتجات وتعدّل السعر والمخزون وتغيّر حالة الطلب.</p>
+        <h3 data-en="Dar Qamar">دار قمر</h3>
+        <p class="kind" data-en="Boutique">بوتيك</p>
+        <p class="desc" data-en="A catalogue with prices, sizes and colours, a cart, and orders by WhatsApp. The dashboard adds products, edits price and stock, and moves each order along.">كتالوج بالأسعار والمقاسات والألوان، سلة، وطلب على واتساب. ولوحة تزوّد بيها المنتجات وتعدّل السعر والمخزون وتغيّر حالة الطلب.</p>
         <ul class="facts">
-          <li><b>النشر</b> GitHub Pages</li>
-          <li><b>البيانات</b> Supabase</li>
+          <li><b data-en="Hosting">النشر</b> GitHub Pages</li>
+          <li><b data-en="Data">البيانات</b> Supabase</li>
         </ul>
-        <a class="go" href="https://22joeuni.github.io/dar-qamar-boutique/" target="_blank" rel="noopener">افتح الموقع<span aria-hidden="true">↗</span></a>
+        <a class="go" href="https://22joeuni.github.io/dar-qamar-boutique/" target="_blank" rel="noopener"><span class="go-t" data-en="Open the site">افتح الموقع</span><span aria-hidden="true">↗</span></a>
       </div>
     </article>
 
@@ -98,19 +106,19 @@
       <a class="shot" href="https://22joeuni.github.io/smilecare-clinic-demo/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
         <picture>
           <source media="(max-width: 720px)" srcset="img/smilecare-phone.webp" type="image/webp">
-          <img src="img/smilecare-desk.webp" alt="الصفحة الرئيسية لعيادة سمايل كير" width="1200" height="745" loading="lazy">
+          <img src="img/smilecare-desk.webp" alt="الصفحة الرئيسية لعيادة سمايل كير" data-en-alt="Home page of the Smile Care clinic" width="1200" height="745" loading="lazy">
         </picture>
       </a>
       <div class="body">
         <p class="num">03</p>
-        <h3>سمايل كير</h3>
-        <p class="kind">عيادة أسنان</p>
-        <p class="desc">حجز موعد في خطوات قليلة، وحساب للمريض يشوف فيه حجوزاته. ولوحة للعيادة فيها المواعيد وحالة كل موعد.</p>
+        <h3 data-en="Smile Care">سمايل كير</h3>
+        <p class="kind" data-en="Dental clinic">عيادة أسنان</p>
+        <p class="desc" data-en="Booking an appointment in a few steps, and a patient account with its bookings in it. The clinic's dashboard holds the appointments and where each one stands.">حجز موعد في خطوات قليلة، وحساب للمريض يشوف فيه حجوزاته. ولوحة للعيادة فيها المواعيد وحالة كل موعد.</p>
         <ul class="facts">
-          <li><b>النشر</b> GitHub Pages</li>
-          <li><b>البيانات</b> Supabase</li>
+          <li><b data-en="Hosting">النشر</b> GitHub Pages</li>
+          <li><b data-en="Data">البيانات</b> Supabase</li>
         </ul>
-        <a class="go" href="https://22joeuni.github.io/smilecare-clinic-demo/" target="_blank" rel="noopener">افتح الموقع<span aria-hidden="true">↗</span></a>
+        <a class="go" href="https://22joeuni.github.io/smilecare-clinic-demo/" target="_blank" rel="noopener"><span class="go-t" data-en="Open the site">افتح الموقع</span><span aria-hidden="true">↗</span></a>
       </div>
     </article>
 
@@ -118,19 +126,19 @@
       <a class="shot" href="https://22joeuni.github.io/midad-academy-demo/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
         <picture>
           <source media="(max-width: 720px)" srcset="img/midad-phone.webp" type="image/webp">
-          <img src="img/midad-desk.webp" alt="الصفحة الرئيسية لأكاديمية مِداد" width="1200" height="745" loading="lazy">
+          <img src="img/midad-desk.webp" alt="الصفحة الرئيسية لأكاديمية مِداد" data-en-alt="Home page of the Midad academy" width="1200" height="745" loading="lazy">
         </picture>
       </a>
       <div class="body">
         <p class="num">04</p>
-        <h3>أكاديمية مِداد</h3>
-        <p class="kind">منصة كورسات</p>
-        <p class="desc">صفحات الكورسات، وحساب للمتدرب، وتسجيل في الكورس. ولوحة للأكاديمية تتابع بيها التسجيلات.</p>
+        <h3 data-en="Midad Academy">أكاديمية مِداد</h3>
+        <p class="kind" data-en="Course platform">منصة كورسات</p>
+        <p class="desc" data-en="Course pages, a student account, and sign up for a course. The academy's dashboard follows the sign ups.">صفحات الكورسات، وحساب للمتدرب، وتسجيل في الكورس. ولوحة للأكاديمية تتابع بيها التسجيلات.</p>
         <ul class="facts">
-          <li><b>النشر</b> GitHub Pages</li>
-          <li><b>البيانات</b> Supabase</li>
+          <li><b data-en="Hosting">النشر</b> GitHub Pages</li>
+          <li><b data-en="Data">البيانات</b> Supabase</li>
         </ul>
-        <a class="go" href="https://22joeuni.github.io/midad-academy-demo/" target="_blank" rel="noopener">افتح الموقع<span aria-hidden="true">↗</span></a>
+        <a class="go" href="https://22joeuni.github.io/midad-academy-demo/" target="_blank" rel="noopener"><span class="go-t" data-en="Open the site">افتح الموقع</span><span aria-hidden="true">↗</span></a>
       </div>
     </article>
 
@@ -138,54 +146,54 @@
       <a class="shot" href="https://22joeuni.github.io/nova-storefront/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
         <picture>
           <source media="(max-width: 720px)" srcset="img/nova-phone.webp" type="image/webp">
-          <img src="img/nova-desk.webp" alt="الصفحة الرئيسية لمتجر NØVA" width="1200" height="745" loading="lazy">
+          <img src="img/nova-desk.webp" alt="الصفحة الرئيسية لمتجر NØVA" data-en-alt="Home page of the NOVA store" width="1200" height="745" loading="lazy">
         </picture>
       </a>
       <div class="body">
         <p class="num">05</p>
         <h3>NØVA</h3>
-        <p class="kind">متجر ملابس، بالإنجليزي</p>
-        <p class="desc">كولكشن بفلاتر وترتيب، وصفحة لكل قطعة، وسلة ومفضلة بتفضل زي ما هي بعد ما تقفل الصفحة. ولوحة البائع تعدّل الاسم والسعر والصور والمخزون.</p>
+        <p class="kind" data-en="Clothing store, in English">متجر ملابس، بالإنجليزي</p>
+        <p class="desc" data-en="A collection with filters and sorting, a page for each piece, and a cart and wishlist that are still there after you close the page. The seller's dashboard edits the name, price, images and stock.">كولكشن بفلاتر وترتيب، وصفحة لكل قطعة، وسلة ومفضلة بتفضل زي ما هي بعد ما تقفل الصفحة. ولوحة البائع تعدّل الاسم والسعر والصور والمخزون.</p>
         <ul class="facts">
-          <li><b>الواجهة</b> <span dir="ltr">React · TypeScript · Tailwind</span></li>
-          <li><b>البيانات</b> Supabase</li>
+          <li><b data-en="Front end">الواجهة</b> <span dir="ltr">React · TypeScript · Tailwind</span></li>
+          <li><b data-en="Data">البيانات</b> Supabase</li>
         </ul>
-        <a class="go" href="https://22joeuni.github.io/nova-storefront/" target="_blank" rel="noopener">افتح الموقع<span aria-hidden="true">↗</span></a>
+        <a class="go" href="https://22joeuni.github.io/nova-storefront/" target="_blank" rel="noopener"><span class="go-t" data-en="Open the site">افتح الموقع</span><span aria-hidden="true">↗</span></a>
       </div>
     </article>
   </section>
 
   <section id="how" class="how">
     <div class="sec-head">
-      <p class="eyebrow">طريقة العمل</p>
-      <h2>من اللي عندك، للينك شغال</h2>
+      <p class="eyebrow" data-en="How I work">طريقة العمل</p>
+      <h2 data-en="From what you have, to a link that works">من اللي عندك، للينك شغال</h2>
     </div>
     <ol class="steps">
       <li>
-        <h3>بنبدأ من اللي عندك</h3>
-        <p>المنتجات أو الخدمات، الأسعار، الصور، والاسم. مش محتاج تجهّز أي حاجة تقنية.</p>
+        <h3 data-en="We start from what you already have">بنبدأ من اللي عندك</h3>
+        <p data-en="The products or services, the prices, the photos and the name. Nothing technical to prepare.">المنتجات أو الخدمات، الأسعار، الصور، والاسم. مش محتاج تجهّز أي حاجة تقنية.</p>
       </li>
       <li>
-        <h3>أبني الموقع وأربطه بقاعدة بيانات</h3>
-        <p>الواجهة، والسلة أو الحجز، وقاعدة البيانات اللي الطلبات بتتسجل فيها وتفضل محفوظة.</p>
+        <h3 data-en="I build the site and connect the database">أبني الموقع وأربطه بقاعدة بيانات</h3>
+        <p data-en="The front end, the cart or the booking, and the database where orders are saved and kept.">الواجهة، والسلة أو الحجز، وقاعدة البيانات اللي الطلبات بتتسجل فيها وتفضل محفوظة.</p>
       </li>
       <li>
-        <h3>لوحة تحكم خاصة بيك</h3>
-        <p>تعدّل المنتجات والأسعار والصور، وتغيّر حالة الطلبات، من الموبايل ومن غير كود.</p>
+        <h3 data-en="A dashboard of your own">لوحة تحكم خاصة بيك</h3>
+        <p data-en="Change products, prices and photos, and move orders along, from your phone and without code.">تعدّل المنتجات والأسعار والصور، وتغيّر حالة الطلبات، من الموبايل ومن غير كود.</p>
       </li>
       <li>
-        <h3>التسليم</h3>
-        <p>لينك شغال على النت، وشرح سريع للوحة. أي تعديل بعد كده بتبقى قادر تعمله بنفسك.</p>
+        <h3 data-en="Handover">التسليم</h3>
+        <p data-en="A link that works, and a short walk through the dashboard. After that, the small changes are yours to make.">لينك شغال على النت، وشرح سريع للوحة. أي تعديل بعد كده بتبقى قادر تعمله بنفسك.</p>
       </li>
     </ol>
   </section>
 
   <section id="contact" class="contact">
     <div class="contact-in">
-      <h2>عندك سؤال، أو حابب تعمل حاجة شبه دي؟</h2>
-      <p>ابعتلي على الإيميل أو واتساب.</p>
+      <h2 data-en="A question, or something like this in mind?">عندك سؤال، أو حابب تعمل حاجة شبه دي؟</h2>
+      <p data-en="Write to me by email or on WhatsApp.">ابعتلي على الإيميل أو واتساب.</p>
       <div class="links">
-        <a class="btn" href="https://wa.me/201029042131" target="_blank" rel="noopener">واتساب</a>
+        <a class="btn" href="https://wa.me/201029042131" target="_blank" rel="noopener">WhatsApp</a>
         <a class="mail" href="mailto:22joework@gmail.com">22joework@gmail.com</a>
       </div>
     </div>
@@ -195,8 +203,9 @@
 
 <footer class="foot">
   <p class="brand-foot">YNash</p>
-  <p class="note">المواقع اللي فوق تجريبية، والبيانات اللي جواها وهمية.</p>
+  <p class="note" data-en="The sites above are demos, and the data inside them is made up.">المواقع اللي فوق تجريبية، والبيانات اللي جواها وهمية.</p>
 </footer>
 
+<script src="app.js?v=4" defer></script>
 </body>
 </html>
